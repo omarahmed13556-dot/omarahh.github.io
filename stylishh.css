@@ -1,0 +1,268 @@
+.a1,.a2,.a3,.a4,.a5,.pp1{
+    padding: 30px;
+    background-color: #5A7088;
+    width: 60px;
+    border: 2px solid #D0D7E1;
+    height: fit-content;
+    border-radius: 20px;
+    color: #F8F9FA;
+    font-size: larger;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.hhh{
+   margin: auto;
+    padding: auto;
+    background-color: #3F5168;
+    color: #F1F3F5;
+    /* width: 30cm; */
+    font-size: larger;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.button,.buttonn{
+    background-color: #4C8C7A;
+    color: white;
+    font-size: larger;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 12px 20px;
+    width: 150px;
+    height: 50px;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.25s ease, transform 0.2s ease;
+}
+.button:hover,.buttonn:hover{
+    background-color: #395766;
+    transform: translateY(-2px);
+}
+.a2:hover,.a3:hover,.a4:hover,.a5:hover,.pp1:hover
+{
+  background-color: #395766;
+    color: white;
+    border-radius: 20px;
+    margin-left: 40px;
+    width: 100px;
+
+}
+
+.a1 .course-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #F3F5F7;
+    color: #1F2933;
+    padding: 10px;
+    border: 1px solid #BCC3CC;
+    border-radius: 5px;
+    width: 200px;
+    z-index: 10;
+}
+
+.a1:hover 
+{
+    background-color: #395766;
+    color: white;
+    border-radius: 20px;
+    margin-left: 40px;
+    width: 100px;
+
+}
+
+.a1:hover .course-content {
+    display: block;
+}
+.divtn{
+    background-color: #A7D7C5;
+
+}
+.fff{
+    width: 30px ;
+    height: 15px ;
+    background-color: #4F5B72;
+    color :white ;
+    font-size: larger;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+a {
+    color: #1F2933;
+    text-decoration: none;
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+a:hover {
+    color: #ffffff;
+}
+
+.divhh a,
+nav .divt a {
+    display: inline-block;
+    padding: 10px 16px;
+    margin: 4px 4px 4px 0;
+    border-radius: 12px;
+    background-color: rgba(40, 85, 150, 0.565);
+    color: #b7bec5;
+}
+
+.divhh a:hover,
+nav .divt a:hover {
+     background-color: white;
+    color :rgba(40, 85, 150, 0.565) ;
+}
+
+
+
+
+body{
+    background: linear-gradient(135deg, #E3E7EA 0%, #C8D4DE 50%, #A8BCC8 100%);
+    background-size: cover;
+}
+header h1 {
+    text-align: center;
+    color: #1F2933;
+    margin-top: 30px;
+    font-size: 2rem;
+}
+form {
+    max-width: 380px;
+    margin: 30px auto;
+    padding: 24px;
+    background-color: rgba(255,255,255,0.88);
+    border: 1px solid rgba(112,130,150,0.35);
+    border-radius: 20px;
+    box-shadow: 0 14px 30px rgba(15, 23, 42, 0.12);
+}
+form input[type="search"],
+form select {
+    width: 100%;
+    padding: 14px 16px;
+    margin: 14px 0;
+    border: 1px solid #A2B0BD;
+    border-radius: 12px;
+    background-color: #F7FAFC;
+    color: #1F2933;
+    font-size: 1rem;
+}
+form input[type="search"]::placeholder {
+    color: #7A8695;
+}
+form input[type="submit"] {
+    width: 100%;
+    max-width: 200px;
+    display: block;
+    margin: 18px auto 0;
+}
+.noo{
+    font-size: larger;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.no{
+    font-style: normal;
+    font-weight: bolder;
+    color :white ;
+    background-color: #4C8C7A;
+    padding: auto;
+    margin-left: 50px ;
+    height: 65px;
+    width: 190px;
+    justify-content: center;
+    align-items: center;
+    display: flex ;
+    text-align: center;
+    text-align: bottom 10px ;
+    font-size: xx-large;
+}
+.email{
+    color:white ;
+    background-color: #4C8C7A ;
+    font-display: block;
+    width: fit-content;
+}
+.ema:hover{
+    color:darkgreen;
+
+}
+.ema{
+    color:white ;
+    display: inline;
+}
+
+.divhh{
+    display: inline;
+
+}
+h1.hhc{
+    margin-left: 350px;
+    padding: auto ;
+}
+.course-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background-color: rgba(255,255,255,0.88);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.course-table th, .course-table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #A2B0BD;
+}
+.course-table th {
+    background-color: #3F5168;
+    color: #F1F3F5;
+    font-weight: bold;
+    font-size: larger;
+}
+.course-table tbody tr:nth-child(even) {
+    background-color: #F7FAFC;
+}
+.course-table tbody tr:hover {
+    background-color: #E3E7EA;
+}
+.add,.hosa{
+    display: inline-block;
+    padding: 10px 16px;
+    margin: 4px 4px 4px 0;
+    border-radius: 12px;
+    background-color: rgba(40, 85, 150, 0.565);
+    color: #b7bec5;
+}
+.add:hover{
+    background-color: white;
+    color :rgba(40, 85, 150, 0.565)
+}
+footer {
+    background-color: #3F5168;
+    color: #F1F3F5;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.fff{
+    display: inline;
+
+}
+footer h3,
+footer h2 {
+    margin: 10px 0;
+    color: #F1F3F5;
+}
+
+footer a {
+    color: #F1F3F5;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+footer a:hover {
+    color: #A7D7C5;
+}
+
+
